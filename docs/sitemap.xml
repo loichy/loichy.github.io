@@ -2,18 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://loichy.github.io/anr-adaptagrichain.html</loc>
-    <lastmod>2026-10-08T09:13:35.289Z</lastmod>
+    <lastmod>2026-12-09T13:51:53.729Z</lastmod>
   </url>
   <url>
-    <loc>https://loichy.github.io/research.html</loc>
-    <lastmod>2026-12-09T13:40:42.489Z</lastmod>
-  </url>
-  <url>
-    <loc>https://loichy.github.io/curriculum.html</loc>
-    <lastmod>2026-12-09T13:50:58.285Z</lastmod>
+    <loc>https://loichy.github.io/teaching.html</loc>
+    <lastmod>2026-12-09T13:51:54.007Z</lastmod>
   </url>
   <url>
     <loc>https://loichy.github.io/index.html</loc>
-    <lastmod>2026-12-09T13:51:16.019Z</lastmod>
+    <lastmod>2026-12-09T13:51:53.740Z</lastmod>
+  </url>
+  <url>
+    <loc>https://loichy.github.io/research.html</loc>
+    <lastmod>2026-12-09T13:51:53.740Z</lastmod>
+  </url>
+  <url>
+    <loc>https://loichy.github.io/curriculum.html</loc>
+    <lastmod>2026-12-09T13:51:53.730Z</lastmod>
   </url>
 </urlset>
