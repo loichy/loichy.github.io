@@ -70,3 +70,100 @@ div > .description {
   border-color: var(--header-hover) !important;
   color: var(--header-hover) !important;
 }
+
+
+/* ------------------------------------------------------------------
+   Page Research : références et bouton "Abstract" dépliable
+   ------------------------------------------------------------------ */
+
+/* Un peu d'air entre les références */
+#quarto-content ul > li {
+  margin-bottom: 0.9rem;
+}
+#quarto-content ul > li > p {
+  margin-bottom: 0.35rem;
+}
+
+/* Conteneur */
+details.abstract {
+  margin: 0.3rem 0 0.6rem 0;
+}
+
+/* Le bouton */
+details.abstract > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  list-style: none;              /* retire le triangle natif (Firefox) */
+  cursor: pointer;
+  user-select: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--header-text);
+  border: 1.5px solid var(--header-text);
+  border-radius: 999px;
+  padding: 0.12rem 0.75rem 0.12rem 0.6rem;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+details.abstract > summary::-webkit-details-marker {
+  display: none;                 /* retire le triangle natif (Chrome/Safari) */
+}
+
+/* Pandoc entoure parfois le libellé d'un <p> : on le neutralise */
+details.abstract > summary > p {
+  display: inline;
+  margin: 0;
+}
+
+/* La flèche (chevron dessiné en CSS) */
+details.abstract > summary::before {
+  content: "";
+  width: 0.45em;
+  height: 0.45em;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);     /* pointe vers la droite */
+  transition: transform 0.2s ease;
+}
+details.abstract[open] > summary::before {
+  transform: rotate(45deg);      /* pointe vers le bas une fois ouvert */
+}
+
+details.abstract > summary:hover,
+details.abstract[open] > summary {
+  background-color: var(--header-text);
+  color: #fff;
+}
+details.abstract > summary:focus-visible {
+  outline: 2px solid var(--header-hover);
+  outline-offset: 2px;
+}
+
+/* La boîte contenant le résumé */
+details.abstract > :not(summary) {
+  margin: 0;
+}
+details.abstract > p {
+  background-color: var(--abstract-bg);
+  border-left: 4px solid var(--header-text);
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  text-align: justify;
+  color: rgba(0, 0, 0, 0.8);
+}
+details.abstract > summary + p {
+  margin-top: 0.5rem;
+  border-top-right-radius: 6px;
+}
+details.abstract > p:last-child {
+  border-bottom-right-radius: 6px;
+}
+details.abstract[open] > p {
+  animation: abstract-fade 0.2s ease;
+}
+@keyframes abstract-fade {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: none; }
+}

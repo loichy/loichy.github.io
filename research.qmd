@@ -1,26 +1,57 @@
 ---
 title: "Research"
-description: |
-  **Research interests:** Agricultural economics, environmental economics, and climate change related issues (impacts, adaptation and mitigation)
-
-  **Tools:** Applied modeling, industrial organization models, microeconomic models, systematic literature review
 ---
 
+## Working papers
+* **L. Henry**. Have economists really "let down the world"?  A quantitative overview of the economics engagement on climate change. *November 2026, Working Paper available on request*
+
+  <details class="abstract">
+  <summary>Abstract</summary>
+
+  How has economics engaged with climate change, and how is this research positioned within the discipline? We address these questions by assembling bibliographic data on research published in economics journals between 1960 and 2023 and developing a keyword-based procedure to identify climate-related articles. First, we show that climate-related research initially developped within energy and environmental economics, while remaining marginal in leading economics journals. Since 2010, it has expanded across a wider range of fields and now accounts for a share of publications in leading economics journals comparable to that observed in other scientific disciplines. Second,	climate-related articles receive 30.3\% more citation, on average, than other articles published in the same journal and year. Reference patterns reveal the extent to which this research draws on knowledge outside economics. Third, climate-related research draws more heavily on other scientific disciplines, particularly the natural sciences, while relying strongly on the intellectual foundations established by environmental and energy economics. Fourth, topic modelling reveals a heterogeneous research landscape, ranging from relatively insular strands focused on optimal climate policy and carbon pricing to more interdisciplinary research agendas, especially applied to sectoral analyses.  Overall, climate change has become an increasingly prominent object of	economic research, yet remains addressed through diverse research agendas rather than a unified intellectual field.  
+
+  </details>
+
+* K. de Bruin, **L. Henry**, C. Kweku Kyei, and M. Yakut. Macroeconomic Impacts of Climate-Induced Damages in Ireland: A CGE Analysis of Secondary Impacts. [ESRI working paper, September 2024](https://www.econstor.eu/bitstream/10419/303166/1/1902816706.pdf)
+
+  <details class="abstract">
+  <summary>Abstract</summary>
+
+  Designing and implementing effective and efficient climate policies requires an understanding of climate change impacts. However, the estimation of climate change impacts remains lacking, without an understanding of the sectoral details of climate change impacts and their further impacts on the wider economy. In this paper, we apply a production function approach to implement several climate change impacts into an intertemporal computable general equilibrium (CGE) model of the Irish Economy, the I3E model. Our results show that, without adaptation, coastal impacts on the macroeconomy will be the highest, followed by labour productivity impacts. Examining different household types, we find that richer households are impacted more than poorer. In this paper we account for interlinkages between sectors, and show how climate change impacts impact other parts of the economy, which is neither clearly assessed in econometric assessments within the literature, nor in classic Integrated Assessment Models with few consisting of production sectors.
+
+  </details>
+
 ## Work in progress
-* K. de Bruin, **L.Henry**, C. Kweku Kyei, and M. Yakut. Macroeconomic Impacts of Climate-Induced
-Damages in Ireland: A CGE Analysis of Secondary Impacts.
+
 <!-- * **L.Henry**. Farmers’ behavioral response toward threshold-based policies. -->
 
-## Working papers
-* **L.Henry**. Have economists really “let down the world”? A quantitative overview of the economic literature on climate change. [Link to the most recent version](https://www.dropbox.com/scl/fi/6vtpt4gbn9h4ai7w9waim/CC_Econ_SystRev_WP2.pdf?rlkey=7em0d97n0gtsj1px3gxhxkreu&st=3r9k2bgt&dl=0)
+* F. Bareille, B. Daran, L. Henry. Relocating crops to adapt to climate change:
+towards the role of agro-intermediary firms.
+
+* B. Daran, L. Henry, D. Perry. Spatial and Supply-Chain Heterogeneity in the Price Response of Fruits and Vegetables to Weather Shocks in France.
 
 ## Publications
 * **L. Henry**. Adapting the Designated Area of Geographical Indications to Climate Change. *American Journal of Agricultural Economics*. 2023. [Publisher's link.](https://doi.org/10.1111/ajae.12358) [Link to supplementary appendix.](https://www.dropbox.com/s/elboli8ocpj4g2d/SupplementaryAppendix.pdf?dl=0)
+
+  <details class="abstract">
+  <summary>Abstract</summary>
+  
+  This paper examines the agricultural supply relocation of products under geographical indication (GI) labels as an option to adapt to climate change. I develop a stylized framework that endogenously relates the delineation of the production area of the GI product to the distribution of specific geographical characteristics and their influence on the quality of the product and the corresponding comparative advantages. The model can then study how the GI production area responds to climate-related changes in the production conditions. The model shows that the GI production area can marginally expand as climate change worsens the production conditions, but it may disappear under more severe degradations. This opportunity to relocate current GIs hinges on striking a careful balance between mitigating climate-induced yield losses and altering quality, but it is also threatened by political economy barriers that govern the redistribution of GI rents.
+  
+  </details>
+
 * S. De Cara, **L. Henry** and P.A. Jayet. Optimal coverage of an emission tax in the presence of monitoring, reporting, and verification costs. *Journal of Environmental Economics and Management*. 2018. [Publisher's link.](https://www.sciencedirect.com/science/article/pii/S0095069617302814) [Link to preprint.](https://hal.archives-ouvertes.fr/hal-01736839)
 
+  <details class="abstract">
+  <summary>Abstract</summary>
+  
+  Environmental policies often include exemptions for some firms, e.g. the small emitters. This paper explores the implications of such exemptions in the case of an emission tax, and in the presence of monitoring, reporting, and verification (MRV) costs. We develop an analytical framework capturing the trade-off between the cost-effectiveness of a broader tax base, and the savings on MRV costs enabled by a partial coverage. Second-best partial coverage is defined by a threshold value of some characteristic of the firms below which firms are exempted. We characterize the optimal threshold and discuss its welfare implications. Since determining this threshold is demanding in terms of information regarding firm-level MRV and abatement costs, we show how limited knowledge about these costs at the aggregate level can be used in practice to approximate the optimal threshold. We apply this framework to assess the welfare implications of such an instrument in the case of greenhouse gas emissions from European agriculture. The findings indicate that exempting the small emitters may provide significant savings on MRV costs compared to the full coverage, while still incentivizing cost-effective reductions in emissions.
+  
+  </details>
+  
 ## Other publications
 
-* **L. Henry**. Approches économiques de l’évaluation d’impact du changement climatique sur l’agriculture. Chapter in *Agriculture et Changement Climatique. Impacts, Adaptation et Atténuation*. Edited by P. Debaeke, Philippe, N. Graveline, et al. Quae editions. 2025. [Link to book.](https://doi.org/10.35690/978-2-7592-4012-8)
+* **L. Henry**. Approches économiques de l’évaluation d’impact du changement climatique sur l’agriculture. Chapter in *Agriculture et Changement Climatique. Impacts, Adaptation et Atténuation*. Edited by P. Debaeke, N. Graveline, et al. Quae editions. 2025. [Link to book.](https://doi.org/10.35690/978-2-7592-4012-8)
 
 * K. Duffy, K. de Bruin, **L. Henry**, C. Kweku Kyei, A. Nolan, and B. Walsh. Health impacts of climate change
 and mitigation policies in Ireland. 2024. [Link to report.](http://dx.doi.org/10.26504/rs188)
